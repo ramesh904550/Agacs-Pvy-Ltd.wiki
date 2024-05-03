@@ -1,0 +1,1 @@
+AGACS real time agile approach to prioritization helps to eliminate risks first and thus accelerating opportunity qualification. The practices are very unique and they engage with the clients, right from vision till exit.
